@@ -17,7 +17,6 @@
     "@semantic-release/release-notes-generator": "^13.0.0"
   },
   "devDependencies": {
-    "semantic-release": "23.1.1",
     "prettier": "3.10.3"
   },
   "engines": {
@@ -53,7 +52,6 @@
     "url": "https://github.com/semantic-release/gitlab-config.git"
   },
   "scripts": {
-    "semantic-release": "semantic-release",
     "lint": "prettier --check \"*.{js,json,md}\" \".github/**/*.yml\"",
     "lint:fix": "prettier --write \"*.{js,json,md}\" \".github/**/*.yml\""
   },
