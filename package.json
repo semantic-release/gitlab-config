@@ -11,10 +11,10 @@
     "Gregor Martynus (https://twitter.com/gr2m)"
   ],
   "dependencies": {
-    "@semantic-release/commit-analyzer": "^12.0.0",
-    "@semantic-release/gitlab": "^13.0.0",
-    "@semantic-release/npm": "^12.0.0",
-    "@semantic-release/release-notes-generator": "^13.0.0"
+    "@semantic-release/commit-analyzer": "^14.0.0",
+    "@semantic-release/gitlab": "^14.0.0",
+    "@semantic-release/npm": "^14.0.0",
+    "@semantic-release/release-notes-generator": "^15.0.0"
   },
   "devDependencies": {
     "prettier": "3.10.3"
